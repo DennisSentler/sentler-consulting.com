@@ -316,6 +316,7 @@ h3 { margin: 0 0 .4rem; font-size: 1.1rem; color: var(--dark); line-height: 1.3;
 }
 .contact-grid.cal dl > div:last-child { border-bottom: 1px solid rgba(255, 255, 255, .2); }
 .contact-grid.cal dt { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; }
+.direct a { text-decoration-skip-ink: none; }
 /* Unter ~48rem Breite nutzt Cal.com sein schlichtes Einzelspalten-Layout (ohne Rahmen und Branding-Zeile) */
 .cal-embed { width: 100%; max-width: 40rem; min-height: 34rem; margin: 0 auto; overflow: auto; background: #fff; border-radius: .75rem; }
 .fallback { margin: 0; font-size: .92rem; color: #dbe6eb; text-align: center; }
