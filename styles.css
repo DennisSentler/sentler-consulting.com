@@ -283,17 +283,20 @@ h3 { margin: 0 0 .4rem; font-size: 1.1rem; color: var(--dark); line-height: 1.3;
 
 /* Kontakt mit Cal.com-Embed (index-v2) */
 .contact-grid.cal {
-  grid-template-columns: 1fr; gap: 2.5rem; align-items: start;
+  grid-template-columns: 1fr; gap: 0; align-items: start;
   grid-template-areas: "intro" "cal" "direct";
 }
 @media (min-width: 62rem) {
   .contact-grid.cal {
-    grid-template-columns: 1fr 1fr; column-gap: 4rem; row-gap: 2.5rem;
+    grid-template-columns: 1fr 1fr; column-gap: 4rem;
     grid-template-areas: "intro cal" "direct cal";
   }
+  .contact-grid.cal .cal-wrap, .contact-grid.cal .direct { align-self: end; }
+  .contact-grid.cal .cal-wrap { margin-bottom: 0; }
 }
-.cal-intro { grid-area: intro; }
-.cal-wrap { grid-area: cal; min-width: 0; }
+.cal-intro { grid-area: intro; margin-bottom: 2.5rem; }
+.cal-wrap { grid-area: cal; min-width: 0; margin-bottom: 2.5rem; }
+.cal-links { margin-top: 1rem; }
 .direct { grid-area: direct; }
 .cal-intro h3 { color: #fff; font-size: 1.6rem; margin-bottom: .6rem; }
 .cal-intro p { margin: 0 0 1.5rem; color: #dbe6eb; max-width: 34rem; }
@@ -314,9 +317,9 @@ h3 { margin: 0 0 .4rem; font-size: 1.1rem; color: var(--dark); line-height: 1.3;
 .contact-grid.cal dl > div:last-child { border-bottom: 1px solid rgba(255, 255, 255, .2); }
 .contact-grid.cal dt { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; }
 /* Unter ~48rem Breite nutzt Cal.com sein schlichtes Einzelspalten-Layout (ohne Rahmen und Branding-Zeile) */
-.cal-embed { width: 100%; max-width: 40rem; min-height: 34rem; margin: 0 auto 1rem; overflow: auto; background: #fff; border-radius: .75rem; }
+.cal-embed { width: 100%; max-width: 40rem; min-height: 34rem; margin: 0 auto; overflow: auto; background: #fff; border-radius: .75rem; }
 .fallback { margin: 0; font-size: .92rem; color: #dbe6eb; text-align: center; }
-.cal-wrap .fallback a, .cal-wrap noscript a { color: #fff; }
+.cal-links .fallback a, .cal-links noscript a { color: #fff; }
 
 /* Footer */
 .site-footer { background: var(--dark-2); color: #c5d3da; padding-block: 1.75rem; font-size: .92rem; }
